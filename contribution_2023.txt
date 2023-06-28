@@ -300,3 +300,4 @@ Commit on 2023-06-21 00:00:00 - Update project documentation
 Commit on 2023-06-21 00:00:00 - Implement cross-validation techniques
 Commit on 2023-06-22 00:00:00 - Improve training speed and efficiency
 Commit on 2023-06-23 00:00:00 - Update project documentation
+Commit on 2023-06-28 00:00:00 - Add unit tests for core modules
