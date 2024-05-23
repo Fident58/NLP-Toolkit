@@ -878,3 +878,4 @@ Commit on 2024-05-20 00:00:00 - Update project documentation
 Commit on 2024-05-21 00:00:00 - Implement cross-validation techniques
 Commit on 2024-05-21 00:00:00 - Update project documentation
 Commit on 2024-05-21 00:00:00 - Add new feature for image processing
+Commit on 2024-05-23 00:00:00 - Add unit tests for core modules
