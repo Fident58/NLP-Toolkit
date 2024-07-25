@@ -364,3 +364,4 @@ Commit on 2024-07-24 00:00:00 - Refactor data cleaning pipeline
 Commit on 2024-07-25 00:00:00 - Implement cross-validation techniques
 Commit on 2024-07-25 00:00:00 - Update project documentation
 Commit on 2024-07-25 00:00:00 - Implement cross-validation techniques
+Commit on 2024-07-25 00:00:00 - Update requirements and dependencies
