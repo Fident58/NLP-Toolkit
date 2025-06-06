@@ -117,3 +117,4 @@ Commit on 2025-06-02 00:00:00 - Fix bug in data preprocessing script
 Commit on 2025-06-03 00:00:00 - Update documentation and README
 Commit on 2025-06-04 00:00:00 - Improve logging and error handling
 Commit on 2025-06-05 00:00:00 - Improve logging and error handling
+Commit on 2025-06-06 00:00:00 - Refactor model training loop
