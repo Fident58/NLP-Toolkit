@@ -273,3 +273,4 @@ Commit on 2026-02-18 00:00:00 - Update documentation and README
 Commit on 2026-02-20 00:00:00 - Add unit tests for model evaluation
 Commit on 2026-02-23 00:00:00 - Add unit tests for model evaluation
 Commit on 2026-02-25 00:00:00 - Add unit tests for model evaluation
+Commit on 2026-02-27 00:00:00 - Improve logging and error handling
